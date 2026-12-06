@@ -11,7 +11,6 @@
 echo "CONFIG_PSI=y
 CONFIG_KPROBES=y
 CONFIG_SENSORS_PWM_FAN=y" >> target/linux/rockchip/armv8/config-6.12
-cat target/linux/rockchip/armv8/config-6.12
 
 
 # 集成CPU性能跑分脚本
