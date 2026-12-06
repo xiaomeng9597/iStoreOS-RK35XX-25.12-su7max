@@ -27,7 +27,7 @@ cp -a $GITHUB_WORKSPACE/configfiles/dts/rk3576/* target/linux/rockchip/dts/rk357
 
 
 #复制补丁文件到指定目录下
-cp -a $GITHUB_WORKSPACE/configfiles/packages/patches/* target/linux/rockchip/patches-6.6/
+# cp -a $GITHUB_WORKSPACE/configfiles/packages/patches/* target/linux/rockchip/patches-6.6/
 
 
 # iStoreOS-settings
