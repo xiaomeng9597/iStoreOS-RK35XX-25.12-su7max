@@ -1,0 +1,10 @@
+--- a/Documentation/devicetree/bindings/pwm/pwm-rockchip.yaml	2026-12-06 08:07:51.967118731 +0800
++++ b/Documentation/devicetree/bindings/pwm/pwm-rockchip.yaml	2026-12-06 08:07:51.967118731 +0800
+@@ -15,6 +15,7 @@
+       - const: rockchip,rk2928-pwm
+       - const: rockchip,rk3288-pwm
+       - const: rockchip,rk3328-pwm
++      - const: rockchip,rk3576-pwm
+       - const: rockchip,vop-pwm
+       - items:
+           - const: rockchip,rk3036-pwm
