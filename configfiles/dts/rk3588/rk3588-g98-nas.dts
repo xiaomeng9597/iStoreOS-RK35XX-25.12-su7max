@@ -1061,10 +1061,6 @@
 	status = "okay";
 };
 
-&uart4 {
-	status = "disabled";
-};
-
 /* uart7m2 (feba0000) muxes to GPIO1_PB4/PB5. Historically pcie2_0_rst
  * was on GPIO1_PB4 and uart7 probing would steal the pinctrl, taking
  * the first 2.5G NIC down. Keep uart7 disabled: some board revisions
