@@ -1031,11 +1031,10 @@
 	bus-width = <8>;
 	no-sdio;
 	no-sd;
-	supports-emmc;
 	non-removable;
 	max-frequency = <200000000>;
-	mmc-hs400-1_8v;
-	mmc-hs400-enhanced-strobe;
+	mmc-hs200-1_8v;
+	/delete-property/ supports-cqe;
 	full-pwr-cycle-in-suspend;
 	status = "okay";
 };
